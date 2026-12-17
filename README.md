@@ -85,10 +85,6 @@ Leading `*.` markers from upstream domain feeds are removed because the
 downstream domain matcher expects suffixes such as `example.com` rather than
 `*.example.com`.
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## Scope and limitations
 
 - These lists represent the configured sources, not a guarantee of every IP or
@@ -101,3 +97,7 @@ This project is licensed under the [MIT License](LICENSE).
   or parsing failures stop the run; no source content is executed.
 - The updater never crawls arbitrary links or deletes entries merely because
   they are absent from a live feed. Review the preview before using `--apply`.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
